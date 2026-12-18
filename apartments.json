@@ -391,6 +391,40 @@
     ]
   },
   {
+    "id": "1295034",
+    "rooms": "3",
+    "total_area": "82.6",
+    "price": 13381200,
+    "floor": "4",
+    "buildingSection": "Литер 2",
+    "apartmentNumber": "156",
+    "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l2_p5_f4_n06.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "1295035",
+    "rooms": "3",
+    "total_area": "79.1",
+    "price": 12814200,
+    "floor": "4",
+    "buildingSection": "Литер 2",
+    "apartmentNumber": "157",
+    "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l2_p5_f4_n01.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "1295040",
     "rooms": "3",
     "total_area": "82.7",
@@ -758,6 +792,23 @@
     "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l4_p5_f6_n06.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "1295481",
+    "rooms": "1",
+    "total_area": "40.6",
+    "price": 7105000,
+    "floor": "5",
+    "buildingSection": "Литер 4",
+    "apartmentNumber": "251",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l4_p7_f5_n07.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -1702,8 +1753,8 @@
   {
     "id": "12108307",
     "rooms": "2",
-    "total_area": "63.53",
-    "price": 9974210,
+    "total_area": "63.5",
+    "price": 9969500,
     "floor": "1",
     "buildingSection": "Литер 6",
     "apartmentNumber": "51",
@@ -2025,8 +2076,8 @@
   {
     "id": "12108437",
     "rooms": "2",
-    "total_area": "72.29",
-    "price": 11349530,
+    "total_area": "72.3",
+    "price": 11351100,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "2",
@@ -2042,8 +2093,8 @@
   {
     "id": "12108439",
     "rooms": "2",
-    "total_area": "64.36",
-    "price": 10104520,
+    "total_area": "64.4",
+    "price": 10110800,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "4",
@@ -2059,8 +2110,8 @@
   {
     "id": "12108440",
     "rooms": "3",
-    "total_area": "90.72",
-    "price": 14243040,
+    "total_area": "90.7",
+    "price": 14239900,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "5",
@@ -2076,8 +2127,8 @@
   {
     "id": "12108484",
     "rooms": "3",
-    "total_area": "87.56",
-    "price": 13746920,
+    "total_area": "87.5",
+    "price": 13737500,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "48",
@@ -2093,8 +2144,8 @@
   {
     "id": "12108486",
     "rooms": "2",
-    "total_area": "68.57",
-    "price": 10765490,
+    "total_area": "68.6",
+    "price": 10770200,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "50",
@@ -2144,8 +2195,8 @@
   {
     "id": "12108507",
     "rooms": "3",
-    "total_area": "84.25",
-    "price": 13227250,
+    "total_area": "84.3",
+    "price": 13235100,
     "floor": "5",
     "buildingSection": "Литер 7",
     "apartmentNumber": "71",
@@ -2178,8 +2229,8 @@
   {
     "id": "12108571",
     "rooms": "2",
-    "total_area": "70.38",
-    "price": 11049660,
+    "total_area": "70.4",
+    "price": 11052800,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "135",
@@ -2212,8 +2263,8 @@
   {
     "id": "12108573",
     "rooms": "3",
-    "total_area": "99.71",
-    "price": 15654470,
+    "total_area": "99.7",
+    "price": 15652900,
     "floor": "1",
     "buildingSection": "Литер 7",
     "apartmentNumber": "137",
@@ -2229,8 +2280,8 @@
   {
     "id": "12108577",
     "rooms": "3",
-    "total_area": "84.55",
-    "price": 13274350,
+    "total_area": "84.6",
+    "price": 13282200,
     "floor": "2",
     "buildingSection": "Литер 7",
     "apartmentNumber": "141",
@@ -2280,7 +2331,7 @@
   {
     "id": "8452968",
     "rooms": "2",
-    "total_area": "67.86",
+    "total_area": "67.9",
     "price": 10993320,
     "floor": "1",
     "buildingSection": "Литер 8",
@@ -2297,7 +2348,7 @@
   {
     "id": "8452969",
     "rooms": "2",
-    "total_area": "67.86",
+    "total_area": "67.9",
     "price": 10993320,
     "floor": "1",
     "buildingSection": "Литер 8",
@@ -2314,7 +2365,7 @@
   {
     "id": "8453014",
     "rooms": "2",
-    "total_area": "67.32",
+    "total_area": "67.3",
     "price": 10905840,
     "floor": "1",
     "buildingSection": "Литер 8",
@@ -2331,7 +2382,7 @@
   {
     "id": "8453060",
     "rooms": "2",
-    "total_area": "67.34",
+    "total_area": "67.4",
     "price": 10909080,
     "floor": "1",
     "buildingSection": "Литер 8",
@@ -2348,7 +2399,7 @@
   {
     "id": "8453124",
     "rooms": "3",
-    "total_area": "90.49",
+    "total_area": "90.5",
     "price": 14659380,
     "floor": "1",
     "buildingSection": "Литер 9",
@@ -2365,7 +2416,7 @@
   {
     "id": "8453125",
     "rooms": "2",
-    "total_area": "66.81",
+    "total_area": "66.8",
     "price": 10823220,
     "floor": "1",
     "buildingSection": "Литер 9",
@@ -2382,7 +2433,7 @@
   {
     "id": "8453145",
     "rooms": "2",
-    "total_area": "67.45",
+    "total_area": "67.4",
     "price": 10926900,
     "floor": "4",
     "buildingSection": "Литер 9",
@@ -2399,7 +2450,7 @@
   {
     "id": "8453186",
     "rooms": "3",
-    "total_area": "97.05",
+    "total_area": "97",
     "price": 15722100,
     "floor": "2",
     "buildingSection": "Литер 9",
@@ -2450,7 +2501,7 @@
   {
     "id": "8453209",
     "rooms": "3",
-    "total_area": "96.95",
+    "total_area": "96.9",
     "price": 15705900,
     "floor": "5",
     "buildingSection": "Литер 9",
@@ -2569,7 +2620,7 @@
   {
     "id": "8453321",
     "rooms": "2",
-    "total_area": "75.31",
+    "total_area": "75.3",
     "price": 12200220,
     "floor": "1",
     "buildingSection": "Литер 9",
@@ -2586,7 +2637,7 @@
   {
     "id": "8453323",
     "rooms": "3",
-    "total_area": "90.09",
+    "total_area": "90.1",
     "price": 14594580,
     "floor": "1",
     "buildingSection": "Литер 9",
@@ -3131,7 +3182,7 @@
     "id": "19607950",
     "rooms": "2",
     "total_area": "65.31",
-    "price": 7837200,
+    "price": 8751540,
     "floor": "1",
     "buildingSection": "Литер 21",
     "apartmentNumber": "3",
@@ -3165,7 +3216,7 @@
     "id": "19607953",
     "rooms": "2",
     "total_area": "66.34",
-    "price": 8889560,
+    "price": 10548060,
     "floor": "2",
     "buildingSection": "Литер 21",
     "apartmentNumber": "6",
@@ -3196,50 +3247,16 @@
     ]
   },
   {
-    "id": "19607960",
-    "rooms": "2",
-    "total_area": "62.50",
-    "price": 8375000,
-    "floor": "2",
-    "buildingSection": "Литер 21",
-    "apartmentNumber": "13",
-    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l21_s1_f2_n09.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "19607972",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 8678400,
+    "price": 11498880,
     "floor": "3",
     "buildingSection": "Литер 21",
     "apartmentNumber": "24",
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l21_s1_f3_n10.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
-    "id": "19607979",
-    "rooms": "1",
-    "total_area": "45.66",
-    "price": 7533900,
-    "floor": "4",
-    "buildingSection": "Литер 21",
-    "apartmentNumber": "29",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l21_s1_f4_n05.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -3264,10 +3281,27 @@
     ]
   },
   {
+    "id": "19608008",
+    "rooms": "2",
+    "total_area": "72.32",
+    "price": 8678400,
+    "floor": "6",
+    "buildingSection": "Литер 21",
+    "apartmentNumber": "54",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l21_s1_f6_n10.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "19608010",
     "rooms": "2",
     "total_area": "66.34",
-    "price": 7960800,
+    "price": 10548060,
     "floor": "7",
     "buildingSection": "Литер 21",
     "apartmentNumber": "56",
@@ -3284,7 +3318,7 @@
     "id": "19608019",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 9690880,
+    "price": 11498880,
     "floor": "7",
     "buildingSection": "Литер 21",
     "apartmentNumber": "64",
@@ -3301,7 +3335,7 @@
     "id": "19608021",
     "rooms": "2",
     "total_area": "68.67",
-    "price": 8240400,
+    "price": 10781190,
     "floor": "1",
     "buildingSection": "Литер 22",
     "apartmentNumber": "2",
@@ -3335,7 +3369,7 @@
     "id": "19608029",
     "rooms": "2",
     "total_area": "65.29",
-    "price": 7834800,
+    "price": 10250530,
     "floor": "1",
     "buildingSection": "Литер 22",
     "apartmentNumber": "9",
@@ -3369,7 +3403,7 @@
     "id": "19608032",
     "rooms": "2",
     "total_area": "66.41",
-    "price": 7969200,
+    "price": 10559190,
     "floor": "2",
     "buildingSection": "Литер 22",
     "apartmentNumber": "12",
@@ -3468,6 +3502,23 @@
     ]
   },
   {
+    "id": "19608073",
+    "rooms": "2",
+    "total_area": "62.46",
+    "price": 8369640,
+    "floor": "5",
+    "buildingSection": "Литер 22",
+    "apartmentNumber": "49",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l22_s1_f5_n09.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "19608077",
     "rooms": "2",
     "total_area": "66.41",
@@ -3505,7 +3556,7 @@
     "id": "19608089",
     "rooms": "2",
     "total_area": "66.41",
-    "price": 8898940,
+    "price": 10559190,
     "floor": "7",
     "buildingSection": "Литер 22",
     "apartmentNumber": "62",
@@ -3522,7 +3573,7 @@
     "id": "19608097",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 8678400,
+    "price": 11498880,
     "floor": "7",
     "buildingSection": "Литер 22",
     "apartmentNumber": "70",
@@ -3539,7 +3590,7 @@
     "id": "19608099",
     "rooms": "2",
     "total_area": "68.67",
-    "price": 8240400,
+    "price": 10781190,
     "floor": "1",
     "buildingSection": "Литер 23",
     "apartmentNumber": "2",
@@ -3607,7 +3658,7 @@
     "id": "19608110",
     "rooms": "2",
     "total_area": "66.41",
-    "price": 8898940,
+    "price": 10559190,
     "floor": "2",
     "buildingSection": "Литер 23",
     "apartmentNumber": "12",
@@ -3692,7 +3743,7 @@
     "id": "19608128",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 8678400,
+    "price": 11498880,
     "floor": "3",
     "buildingSection": "Литер 23",
     "apartmentNumber": "30",
@@ -3794,7 +3845,7 @@
     "id": "19608159",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 9690880,
+    "price": 11498880,
     "floor": "6",
     "buildingSection": "Литер 23",
     "apartmentNumber": "60",
@@ -3811,7 +3862,7 @@
     "id": "19608162",
     "rooms": "2",
     "total_area": "66.41",
-    "price": 7969200,
+    "price": 10559190,
     "floor": "7",
     "buildingSection": "Литер 23",
     "apartmentNumber": "62",
@@ -3930,7 +3981,7 @@
     "id": "19608197",
     "rooms": "2",
     "total_area": "62.46",
-    "price": 8369640,
+    "price": 9931140,
     "floor": "3",
     "buildingSection": "Литер 24",
     "apartmentNumber": "23",
@@ -3947,7 +3998,7 @@
     "id": "19608207",
     "rooms": "2",
     "total_area": "62.46",
-    "price": 8369640,
+    "price": 9931140,
     "floor": "4",
     "buildingSection": "Литер 24",
     "apartmentNumber": "33",
@@ -3964,7 +4015,7 @@
     "id": "19608208",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 8678400,
+    "price": 11498880,
     "floor": "4",
     "buildingSection": "Литер 24",
     "apartmentNumber": "34",
@@ -3981,7 +4032,7 @@
     "id": "19608210",
     "rooms": "2",
     "total_area": "66.34",
-    "price": 8889560,
+    "price": 10548060,
     "floor": "5",
     "buildingSection": "Литер 24",
     "apartmentNumber": "36",
@@ -4015,7 +4066,7 @@
     "id": "19608218",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 9690880,
+    "price": 11498880,
     "floor": "5",
     "buildingSection": "Литер 24",
     "apartmentNumber": "44",
@@ -4049,7 +4100,7 @@
     "id": "19608228",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 8678400,
+    "price": 11498880,
     "floor": "6",
     "buildingSection": "Литер 24",
     "apartmentNumber": "54",
@@ -4066,7 +4117,7 @@
     "id": "19608238",
     "rooms": "2",
     "total_area": "62.46",
-    "price": 7495200,
+    "price": 9931140,
     "floor": "7",
     "buildingSection": "Литер 24",
     "apartmentNumber": "63",
@@ -4083,7 +4134,7 @@
     "id": "19608239",
     "rooms": "2",
     "total_area": "72.32",
-    "price": 9690880,
+    "price": 11498880,
     "floor": "7",
     "buildingSection": "Литер 24",
     "apartmentNumber": "64",
@@ -4658,6 +4709,23 @@
     ]
   },
   {
+    "id": "24915117",
+    "rooms": "2",
+    "total_area": "54.21",
+    "price": 8402550,
+    "floor": "5",
+    "buildingSection": "Литер 25",
+    "apartmentNumber": "79",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s3_f5_n01.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "24915118",
     "rooms": "2",
     "total_area": "61.24",
@@ -4709,23 +4777,6 @@
     ]
   },
   {
-    "id": "24915123",
-    "rooms": "2",
-    "total_area": "54.21",
-    "price": 8402550,
-    "floor": "6",
-    "buildingSection": "Литер 25",
-    "apartmentNumber": "85",
-    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s3_f6_n01.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "24915124",
     "rooms": "2",
     "total_area": "61.24",
@@ -4746,7 +4797,7 @@
     "id": "24915126",
     "rooms": "3",
     "total_area": "79.95",
-    "price": 10553400,
+    "price": 12392250,
     "floor": "6",
     "buildingSection": "Литер 25",
     "apartmentNumber": "88",
@@ -4848,7 +4899,7 @@
     "id": "24915135",
     "rooms": "2",
     "total_area": "60.56",
-    "price": 9689600,
+    "price": 9507920,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "97",
@@ -4865,7 +4916,7 @@
     "id": "24915136",
     "rooms": "2",
     "total_area": "60.78",
-    "price": 9724800,
+    "price": 9542460,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "98",
@@ -5049,23 +5100,6 @@
     ]
   },
   {
-    "id": "24915160",
-    "rooms": "2",
-    "total_area": "55.13",
-    "price": 8545150,
-    "floor": "6",
-    "buildingSection": "Литер 25",
-    "apartmentNumber": "121",
-    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s4_f6_n03.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "24915161",
     "rooms": "2",
     "total_area": "67.86",
@@ -5137,7 +5171,7 @@
     "id": "24915171",
     "rooms": "2",
     "total_area": "69.09",
-    "price": 11054400,
+    "price": 10847130,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "131",
@@ -5491,10 +5525,27 @@
     ]
   },
   {
+    "id": "24915229",
+    "rooms": "2",
+    "total_area": "58.63",
+    "price": 9087650,
+    "floor": "4",
+    "buildingSection": "Литер 25",
+    "apartmentNumber": "189",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s6_f4_n05.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "24915230",
     "rooms": "3",
     "total_area": "77.81",
-    "price": 9337200,
+    "price": 12060550,
     "floor": "4",
     "buildingSection": "Литер 25",
     "apartmentNumber": "190",
@@ -5613,7 +5664,7 @@
     "id": "24915249",
     "rooms": "2",
     "total_area": "60.94",
-    "price": 9750400,
+    "price": 9567580,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "209",
@@ -5630,7 +5681,7 @@
     "id": "24915250",
     "rooms": "2",
     "total_area": "54.56",
-    "price": 8729600,
+    "price": 8565920,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "210",
@@ -5950,6 +6001,23 @@
     ]
   },
   {
+    "id": "24915289",
+    "rooms": "2",
+    "total_area": "58.59",
+    "price": 9081450,
+    "floor": "4",
+    "buildingSection": "Литер 25",
+    "apartmentNumber": "249",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s8_f4_n02.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "24915293",
     "rooms": "3",
     "total_area": "72.72",
@@ -6106,7 +6174,7 @@
     "id": "24915312",
     "rooms": "2",
     "total_area": "60.65",
-    "price": 9704000,
+    "price": 9522050,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "272",
@@ -6123,7 +6191,7 @@
     "id": "24915313",
     "rooms": "2",
     "total_area": "58.77",
-    "price": 9403200,
+    "price": 9226890,
     "floor": "1",
     "buildingSection": "Литер 25",
     "apartmentNumber": "273",
@@ -6198,23 +6266,6 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s9_f3_n02.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
-    "id": "24915321",
-    "rooms": "2",
-    "total_area": "55.07",
-    "price": 8535850,
-    "floor": "3",
-    "buildingSection": "Литер 25",
-    "apartmentNumber": "281",
-    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l25_s9_f3_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -6582,7 +6633,7 @@
     "id": "24915369",
     "rooms": "3",
     "total_area": "76.71",
-    "price": 10279140,
+    "price": 11890050,
     "floor": "5",
     "buildingSection": "Литер 26",
     "apartmentNumber": "25",
@@ -6701,7 +6752,7 @@
     "id": "24915382",
     "rooms": "2",
     "total_area": "54.56",
-    "price": 8729600,
+    "price": 8565920,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "38",
@@ -6718,7 +6769,7 @@
     "id": "24915383",
     "rooms": "2",
     "total_area": "60.94",
-    "price": 9750400,
+    "price": 9567580,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "39",
@@ -7140,27 +7191,10 @@
     ]
   },
   {
-    "id": "24915442",
-    "rooms": "3",
-    "total_area": "65.57",
-    "price": 10163350,
-    "floor": "7",
-    "buildingSection": "Литер 26",
-    "apartmentNumber": "98",
-    "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l26_s3_f7_n06.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "24915443",
     "rooms": "2",
     "total_area": "69.09",
-    "price": 11054400,
+    "price": 10847130,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "99",
@@ -7194,7 +7228,7 @@
     "id": "24915445",
     "rooms": "2",
     "total_area": "66.92",
-    "price": 10707200,
+    "price": 10506440,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "101",
@@ -7364,7 +7398,7 @@
     "id": "24915475",
     "rooms": "2",
     "total_area": "69.97",
-    "price": 9375980,
+    "price": 10985290,
     "floor": "6",
     "buildingSection": "Литер 26",
     "apartmentNumber": "131",
@@ -7449,7 +7483,7 @@
     "id": "24915489",
     "rooms": "2",
     "total_area": "60.78",
-    "price": 9724800,
+    "price": 9542460,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "144",
@@ -7466,7 +7500,7 @@
     "id": "24915490",
     "rooms": "2",
     "total_area": "60.56",
-    "price": 9689600,
+    "price": 9507920,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "145",
@@ -8061,7 +8095,7 @@
     "id": "24915548",
     "rooms": "3",
     "total_area": "79.95",
-    "price": 10553400,
+    "price": 12392250,
     "floor": "6",
     "buildingSection": "Литер 26",
     "apartmentNumber": "202",
@@ -8466,6 +8500,23 @@
     ]
   },
   {
+    "id": "24915610",
+    "rooms": "3",
+    "total_area": "83.14",
+    "price": 10974480,
+    "floor": "6",
+    "buildingSection": "Литер 26",
+    "apartmentNumber": "263",
+    "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l26_s8_f6_n04.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "24915611",
     "rooms": "2",
     "total_area": "54.99",
@@ -8537,7 +8588,7 @@
     "id": "24915619",
     "rooms": "2",
     "total_area": "60.65",
-    "price": 9704000,
+    "price": 9522050,
     "floor": "1",
     "buildingSection": "Литер 26",
     "apartmentNumber": "272",
@@ -8911,7 +8962,7 @@
     "id": "24915658",
     "rooms": "2",
     "total_area": "64.19",
-    "price": 8601460,
+    "price": 9949450,
     "floor": "3",
     "buildingSection": "Литер 27",
     "apartmentNumber": "8",
@@ -9064,7 +9115,7 @@
     "id": "24915670",
     "rooms": "2",
     "total_area": "64.19",
-    "price": 8601460,
+    "price": 9949450,
     "floor": "6",
     "buildingSection": "Литер 27",
     "apartmentNumber": "20",
@@ -9115,7 +9166,7 @@
     "id": "24915674",
     "rooms": "2",
     "total_area": "64.19",
-    "price": 7702800,
+    "price": 9949450,
     "floor": "7",
     "buildingSection": "Литер 27",
     "apartmentNumber": "24",
@@ -9149,7 +9200,7 @@
     "id": "24915676",
     "rooms": "2",
     "total_area": "70.49",
-    "price": 11278400,
+    "price": 11066930,
     "floor": "1",
     "buildingSection": "Литер 27",
     "apartmentNumber": "26",
@@ -9676,7 +9727,7 @@
     "id": "24915733",
     "rooms": "3",
     "total_area": "75.52",
-    "price": 9062400,
+    "price": 11705600,
     "floor": "3",
     "buildingSection": "Литер 27",
     "apartmentNumber": "81",
@@ -9863,7 +9914,7 @@
     "id": "24915759",
     "rooms": "2",
     "total_area": "61.71",
-    "price": 9873600,
+    "price": 9688470,
     "floor": "1",
     "buildingSection": "Литер 27",
     "apartmentNumber": "106",
@@ -10084,7 +10135,7 @@
     "id": "24915785",
     "rooms": "2",
     "total_area": "66.62",
-    "price": 10659200,
+    "price": 10459340,
     "floor": "1",
     "buildingSection": "Литер 27",
     "apartmentNumber": "132",
@@ -10322,7 +10373,7 @@
     "id": "24915811",
     "rooms": "2",
     "total_area": "64.96",
-    "price": 10393600,
+    "price": 10198720,
     "floor": "1",
     "buildingSection": "Литер 28",
     "apartmentNumber": "1",
@@ -10339,7 +10390,7 @@
     "id": "24915812",
     "rooms": "2",
     "total_area": "66.53",
-    "price": 10644800,
+    "price": 10445210,
     "floor": "1",
     "buildingSection": "Литер 28",
     "apartmentNumber": "2",
@@ -10594,7 +10645,7 @@
     "id": "24915851",
     "rooms": "2",
     "total_area": "64.35",
-    "price": 10296000,
+    "price": 10102950,
     "floor": "1",
     "buildingSection": "Литер 28",
     "apartmentNumber": "39",
@@ -10652,6 +10703,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l28_s2_f2_n04.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "24915858",
+    "rooms": "2",
+    "total_area": "54.41",
+    "price": 8433550,
+    "floor": "3",
+    "buildingSection": "Литер 28",
+    "apartmentNumber": "45",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l28_s2_f3_n01.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -10747,7 +10815,7 @@
     "id": "24915878",
     "rooms": "2",
     "total_area": "79.08",
-    "price": 12652800,
+    "price": 12415560,
     "floor": "1",
     "buildingSection": "Литер 28",
     "apartmentNumber": "65",
@@ -10968,7 +11036,7 @@
     "id": "24915904",
     "rooms": "3",
     "total_area": "68.87",
-    "price": 8264400,
+    "price": 10674850,
     "floor": "6",
     "buildingSection": "Литер 28",
     "apartmentNumber": "90",
@@ -11444,7 +11512,7 @@
     "id": "24915994",
     "rooms": "3",
     "total_area": "77.6",
-    "price": 10243200,
+    "price": 12028000,
     "floor": "4",
     "buildingSection": "Литер 28",
     "apartmentNumber": "180",
@@ -11478,7 +11546,7 @@
     "id": "24916000",
     "rooms": "3",
     "total_area": "77.6",
-    "price": 10243200,
+    "price": 12028000,
     "floor": "5",
     "buildingSection": "Литер 28",
     "apartmentNumber": "186",
@@ -11604,6 +11672,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l28_s7_f2_n04.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "24916030",
+    "rooms": "2",
+    "total_area": "55.95",
+    "price": 8784150,
+    "floor": "4",
+    "buildingSection": "Литер 28",
+    "apartmentNumber": "215",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l28_s7_f4_n04.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -12148,6 +12233,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l28_s10_f4_n05.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "24916116",
+    "rooms": "2",
+    "total_area": "54.67",
+    "price": 8473850,
+    "floor": "5",
+    "buildingSection": "Литер 28",
+    "apartmentNumber": "294",
+    "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l28_s10_f5_n01.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -13362,23 +13464,6 @@
     ]
   },
   {
-    "id": "34286017",
-    "rooms": "1",
-    "total_area": "35.75",
-    "price": 5898750,
-    "floor": "3",
-    "buildingSection": "Литер 11",
-    "apartmentNumber": "94",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l11_s4_f3.5.7_n02.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "34286019",
     "rooms": "2",
     "total_area": "52.27",
@@ -13406,6 +13491,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l11_s4_f4.6_n01.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "34286022",
+    "rooms": "1",
+    "total_area": "35.75",
+    "price": 5898750,
+    "floor": "4",
+    "buildingSection": "Литер 11",
+    "apartmentNumber": "99",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l11_s4_f4.6_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -13474,6 +13576,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l11_s4_f4.6_n01.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "34286030",
+    "rooms": "1",
+    "total_area": "35.75",
+    "price": 5898750,
+    "floor": "6",
+    "buildingSection": "Литер 11",
+    "apartmentNumber": "107",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l11_s4_f4.6_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -13736,6 +13855,23 @@
     ]
   },
   {
+    "id": "34286058",
+    "rooms": "1",
+    "total_area": "35.75",
+    "price": 5898750,
+    "floor": "6",
+    "buildingSection": "Литер 12",
+    "apartmentNumber": "20",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s1_f4.6_n02.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "34286061",
     "rooms": "2",
     "total_area": "57.51",
@@ -13763,6 +13899,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s1_f7_n01.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "34286064",
+    "rooms": "1",
+    "total_area": "35.75",
+    "price": 5898750,
+    "floor": "7",
+    "buildingSection": "Литер 12",
+    "apartmentNumber": "25",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s1_f7_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -14552,6 +14705,23 @@
     ]
   },
   {
+    "id": "34286132",
+    "rooms": "1",
+    "total_area": "37.92",
+    "price": 6256800,
+    "floor": "4",
+    "buildingSection": "Литер 12",
+    "apartmentNumber": "84",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s3_f4.6_n04.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
     "id": "34286134",
     "rooms": "2",
     "total_area": "67.34",
@@ -14749,6 +14919,23 @@
     "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s3_f4.6_n07.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "34286152",
+    "rooms": "1",
+    "total_area": "36.49",
+    "price": 6020850,
+    "floor": "7",
+    "buildingSection": "Литер 12",
+    "apartmentNumber": "102",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s3_f7_n01.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -15334,23 +15521,6 @@
     ]
   },
   {
-    "id": "34286204",
-    "rooms": "1",
-    "total_area": "38.75",
-    "price": 6316250,
-    "floor": "6",
-    "buildingSection": "Литер 12",
-    "apartmentNumber": "146",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s4_f4.6_n07.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "34286207",
     "rooms": "2",
     "total_area": "67.79",
@@ -15667,23 +15837,6 @@
     "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s5_f4.6_n03.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
-    "id": "34286228",
-    "rooms": "1",
-    "total_area": "40.97",
-    "price": 6678110,
-    "floor": "4",
-    "buildingSection": "Литер 12",
-    "apartmentNumber": "169",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s5_f4.6_n04.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -16211,6 +16364,23 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s6_f4.6_n02.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "34286269",
+    "rooms": "1",
+    "total_area": "37.05",
+    "price": 6113250,
+    "floor": "6",
+    "buildingSection": "Литер 12",
+    "apartmentNumber": "208",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l12_s6_f4.6_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -17170,23 +17340,6 @@
     ]
   },
   {
-    "id": "34287457",
-    "rooms": "1",
-    "total_area": "37.15",
-    "price": 6129750,
-    "floor": "4",
-    "buildingSection": "Литер 13",
-    "apartmentNumber": "47",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l13_s2_f4,6_n03.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "34287458",
     "rooms": "2",
     "total_area": "66.43",
@@ -18088,23 +18241,6 @@
     ]
   },
   {
-    "id": "34287533",
-    "rooms": "1",
-    "total_area": "38.65",
-    "price": 6299950,
-    "floor": "3",
-    "buildingSection": "Литер 13",
-    "apartmentNumber": "119",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l13_s5_f3-7_n01.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
     "id": "34287534",
     "rooms": "2",
     "total_area": "66.77",
@@ -18948,6 +19084,23 @@
     "description": "Трехкомнатная квартира — это просторное и светлое жилье, созданное для жизни без компромиссов. Три просторные изолированные комнаты позволяют каждому члену семьи иметь свое личное пространство: спальня, детская, кабинет или гостиная — все организуется легко и удобно. Благодаря увеличенному остеклению, интерьер наполняется естественным светом, визуально расширяется и создает ощущение легкости и открытости. Лоджия не только дополняет квартиру практичной зоной для хранения или отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l13_s6_f7_n01.png",
+      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
+      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
+    ]
+  },
+  {
+    "id": "34287601",
+    "rooms": "1",
+    "total_area": "47.01",
+    "price": 7521600,
+    "floor": "7",
+    "buildingSection": "Литер 13",
+    "apartmentNumber": "185",
+    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
+    "images": [
+      "https://bx.sskuban.ru/upload/planers/p/vkl_l13_s6_f7_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
@@ -26020,23 +26173,6 @@
     "description": "Двухкомнатная квартира — это продуманное пространство для комфортной жизни всей семьи. Две изолированные комнаты обеспечивают приватность и гибкость в зонировании: здесь легко разместить спальню, детскую, кабинет или гостиную — в зависимости от ваших потребностей. Просторная кухня вмещает полноценную обеденную зону и дополняется встроенной кладовой, где удобно хранить продукты, бытовую технику или кухонную утварь, сохраняя порядок в основной зоне. Лоджия добавляет функциональную площадь — для хранения, сушки белья или создания уютного уголка отдыха.",
     "images": [
       "https://bx.sskuban.ru/upload/planers/p/vkl_l15_s5_f3-7_n01.png",
-      "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
-      "https://bx.sskuban.ru/upload/iblock/002/z93pqmb7xsaui3atdi1rwzrf9bicw98j/Ген.план_день_3.jpg"
-    ]
-  },
-  {
-    "id": "34288164",
-    "rooms": "1",
-    "total_area": "35.73",
-    "price": 5895450,
-    "floor": "7",
-    "buildingSection": "Литер 15",
-    "apartmentNumber": "152",
-    "description": "Однокомнатная квартира — это гармоничное сочетание современной планировки, естественного света и продуманной функциональности. Пространство легко зонируется на спальную и гостиную зоны, а просторная кухня с возможностью размещения полноценной обеденной группы становится центром домашнего уюта и встреч с близкими. Лоджия, выходящая из жилой зоны, расширяет полезную площадь: здесь можно организовать рабочий уголок, мини-оранжерею или уютное место для отдыха с чашкой кофе утром.",
-    "images": [
-      "https://bx.sskuban.ru/upload/planers/p/vkl_l15_s5_f3-7_n03.png",
       "https://bx.sskuban.ru/upload/iblock/dc7/habln24tis87c7f3be7sav4axe0iyv5i/Rc_01_Final_2_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/143/vq979zqwycb4xfjusmst57mwpyprxmqp/Rc_03_Final_1_11zon.jpg",
       "https://bx.sskuban.ru/upload/iblock/e6a/3ulym7yytc18jv5tm9qyhlb81ffss77b/Top_2_11zon.jpg",
